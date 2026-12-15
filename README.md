@@ -2,7 +2,7 @@
 
 <img src="assets/readme/header.jpg" alt="NO LOVE IN CIRCUIT CITY – Infrastrukturen dog. Världen gjorde det inte." width="100%">
 
-# NO LOVE IN CIRCUIT CITY
+# TELLUS 3 
 
 **Ett snabbt, atmosfäriskt multiplayer-actionspel i en dysfunktionell framtid.**
 
