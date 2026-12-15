@@ -354,10 +354,16 @@ GitHub ska kunna växa organiskt tillsammans med projektet: en gemensam arbetsyt
 ### Föreslagen katalogstruktur
 
 ```text
-no-love-in-circuit-city/
+tellus3-game/
 ├── README.md
 ├── assets/
 │   ├── readme/           # Grafiskt material som används av README
+│   ├── references/       # Inspirationsbilder och referensregister
+│   │   ├── gameplay/
+│   │   ├── environments/
+│   │   ├── characters/
+│   │   ├── lighting/
+│   │   └── animation/
 │   ├── characters/       # Karaktärsassets och koncept
 │   ├── environments/     # Bearbetade miljöassets
 │   ├── photography/      # Originalfotografier och metadata
@@ -373,6 +379,10 @@ no-love-in-circuit-city/
 ```
 
 *Strukturen är ett förslag. De aktuella filerna och källnamnen finns i [materialregistret](docs/materialregister.md). Karaktärsblad, makrofotografier och projektgrafik lagras i `assets/readme/` utan dubbletter.*
+
+### Ladda upp referensbilder
+
+Öppna [referensbiblioteket](assets/references/) och välj rätt kategori. Befintliga gameplayreferenser hör hemma i [gameplay/](assets/references/gameplay/); miljöreferenser i [environments/](assets/references/environments/). Använd **Add file → Upload files** i den valda mappen. Följ riktlinjerna för publiceringsrättigheter.
 
 ### Arbetssätt
 

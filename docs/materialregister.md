@@ -31,6 +31,8 @@ Källbilderna och motsvarande README-bilder är byteidentiska. De lagras därfö
 
 ## Visuella gameplay- och miljöreferenser
 
+Avsedd plats för godkända referensbilder: [gameplay/](../assets/references/gameplay/) för `Gameplayreferens 01–08.webp` och [environments/](../assets/references/environments/) för miljöbilderna `IMG_*.jpeg`. Se [referensbiblioteket](../assets/references/README.md) för alla kategorier och uppladdningsanvisningar.
+
 Följande referensfiler finns i projektets arbetsmaterial. Deras upphov och publiceringsrättigheter är inte verifierade. De hålls utanför det publika repot tills rättigheterna är klarlagda, i enlighet med README:s riktlinje för externa referensbilder.
 
 | Källnamn | Visuell observation |
