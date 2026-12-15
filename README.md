@@ -372,7 +372,7 @@ no-love-in-circuit-city/
 └── tools/               # Skript och produktionsverktyg
 ```
 
-*Strukturen är ett förslag. README-paketet innehåller endast README.md och de egna bildfiler som faktiskt används i assets/readme/.*
+*Strukturen är ett förslag. De aktuella filerna och källnamnen finns i [materialregistret](docs/materialregister.md). Karaktärsblad, makrofotografier och projektgrafik lagras i `assets/readme/` utan dubbletter.*
 
 ### Arbetssätt
 
